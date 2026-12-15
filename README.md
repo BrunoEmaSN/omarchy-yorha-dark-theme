@@ -20,7 +20,7 @@ omarchy-theme-set yorha-dark
 
 Colores, terminal (Alacritty), tmux, btop, Neovim (LazyVim), bordes de Hyprland, Hyprlock, fondo de pantalla y vista previa del unlock.
 
-La pantalla de desbloqueo por modo, el layout de Hyprlock, el tema de GTK/Nautilus y el login de SDDM no pueden ir dentro de un theme de Omarchy. Están en [yorha-extras](https://github.com/TU_USUARIO/yorha-extras).
+La pantalla de desbloqueo por modo, el layout de Hyprlock, el tema de GTK/Nautilus y el login de SDDM no pueden ir dentro de un theme de Omarchy. Están en [yorha-extras](https://github.com/BrunoEmaSN/yorha-extras).
 
 ## Créditos y aviso
 
