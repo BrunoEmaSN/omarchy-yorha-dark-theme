@@ -7,7 +7,7 @@ Theme oscuro para [Omarchy](https://omarchy.org), inspirado en la interfaz YoRHa
 ## Instalación
 
 ```bash
-omarchy-theme-install https://github.com/TU_USUARIO/omarchy-yorha-dark-theme
+omarchy-theme-install https://github.com/BrunoEmaSN/omarchy-yorha-dark-theme
 omarchy-theme-set yorha-dark
 ```
 
